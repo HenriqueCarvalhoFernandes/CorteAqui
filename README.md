@@ -1,4 +1,4 @@
-# CorteAqui — Automação Interna de Pós-Produção
+# CorteAqui — Automação Interna de Pós-Produção 
 
 Ferramenta desktop privada de uso interno para edição local e publicação agendada de vídeos curtos no canal oficial do desenvolvedor.
 
